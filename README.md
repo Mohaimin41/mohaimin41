@@ -1,7 +1,7 @@
 <h1 align="center">Hemlo 👋, I'm Mohaimin</h1>
 <h3 align="center">A Computer Science & Engineering graduate from Bangladesh</h3>
 
-- 🔭 I’m currently working in a stealth startup, check my second profile
+- 🔭 I’m currently working in a stealth startup
 
 - 🌱 I’m currently learning **Systems Engineering and Distributed Systems**
 
@@ -15,6 +15,7 @@ Personal Website: [mohaimin41.github.io](https://mohaimin41.github.io)
 <p align="left">
 <a href="https://www.linkedin.com/in/abdullah-al-mohaimin" target="_blank"><img align="center" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-original.svg" alt="linkedin" height="30" width="40" /></a>
 <a href="https://github.com/mohaimin41" target="_blank"><img align="center" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" alt="github" height="30" width="40" /></a>
+<a href="https://github.com/mohaimin-41" target="_blank"><img align="center" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" alt="github" height="30" width="40" /></a>
 <a href="https://kaggle.com/abdullahalmohaimin" target="_blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/kaggle.svg" alt="kaggle" height="30" width="40" /></a>
 <a href="https://leetcode.com/eh_he" target="_blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="leetcode" height="30" width="40" /></a>
 </p>
